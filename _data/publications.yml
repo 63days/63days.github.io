@@ -15,7 +15,7 @@
   code: https://github.com/KAIST-Visual-AI-Group/DFP
   slides: assets/slides/talk_juil_stanford_2026.pdf
   arXiv: https://arxiv.org/abs/2605.07727
-  thumbnail: assets/images/dfp_thumbnail.png
+  thumbnail: assets/images/dfp_new.png
 
 - key: token-warping
   selected: false
@@ -62,7 +62,7 @@
 - key: bezierflow
   selected: true
   title: "BézierFlow: Bézier Stochastic Interpolant Schedulers for Few-Step Generation"
-  authors: 
+  authors:
     - name: Yunhong Min*
       link: https://myh4832.github.io/
     - name: Juil Koo*
