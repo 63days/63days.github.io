@@ -1,3 +1,22 @@
+- key: drift-wam
+  selected: true
+  title: "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models"
+  authors:
+    - name: Juil Koo
+    - name: Jia-Wei Liu
+      link: https://jia-wei-liu.github.io/
+    - name: Fu-Jen Chu
+      link: https://fujenchu.github.io/
+    - name: Shengyi Qian
+      link: https://jasonqsy.github.io/
+    - name: Minhyuk Sung
+      link: https://mhsung.github.io/
+    - name: Zhaoen Su
+      link: https://scholar.google.com/citations?user=zqFWRFAAAAAJ&hl=en
+  venue: Preprint
+  project: https://63days.github.io/drift-wam/
+  thumbnail: assets/images/driftwam_thumbnail.png
+
 - key: dfp
   selected: true
   title: "Drifting Field Policy: A One-Step Generative Policy via Wasserstein Gradient Flow"
